@@ -1,0 +1,6 @@
+{
+  "name": "CricScore",
+  "description": "An elegant, interactive, ball-by-ball offline cricket scoring app. Create matches, track detailed batsman and bowler stats, log overs, and manage historic scorecards with custom Material 3 visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Stylized Crossed Cricket Bats in Gold/Wood -->
+    <path
+        android:fillColor="#FFB300"
+        android:pathData="M34,22 L38,26 L74,62 L70,66 Z" />
+    <path
+        android:fillColor="#FFD54F"
+        android:pathData="M74,22 L70,26 L34,62 L38,66 Z" />
+
+    <!-- Red Cricket Ball Shadow -->
+    <path
+        android:fillColor="#20000000"
+        android:pathData="M 54, 32 A 22, 22 0 1 0 54, 76 A 22, 22 0 1 0 54, 32 Z" />
+
+    <!-- Red Cricket Ball Main Body -->
+    <path
+        android:fillColor="#D32F2F"
+        android:pathData="M 54, 30 A 22, 22 0 1 0 54, 74 A 22, 22 0 1 0 54, 30 Z" />
+
+    <!-- Ball Highlight -->
+    <path
+        android:fillColor="#40FFFFFF"
+        android:pathData="M 40,40 A 22,22 0 0,1 68,40 A 18,18 0 0,0 40,40 Z" />
+
+    <!-- Left Seam Stitching -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 44, 38 Q 49, 52 44, 66" />
+
+    <!-- Right Seam Stitching -->
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="1.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M 64, 38 Q 59, 52 64, 66" />
+
+    <!-- Center Seam Line -->
+    <path
+        android:strokeColor="#FFCDD2"
+        android:strokeWidth="1"
+        android:strokeLineCap="round"
+        android:pathData="M 54, 31 Q 54, 52 54, 73" />
+</vector>
